@@ -1,10 +1,10 @@
 class Solution {
-    public boolean  isPalindrome(int x) {
-       int dup = x;
+    public boolean  isPalindrome(int a) {
+       int dup = a;
        int reverse_num = 0;
-       while( x>0){
-        int ld = x%10;
-        x = x/10;
+       while( a> 0){
+        int ld = a%10;
+        a = a/10;
         reverse_num = (reverse_num *10)+ld;
        } 
        
